@@ -26,20 +26,8 @@ local OrionLib = {
 	SaveCfg = false
 }
 
--- FIXED ICONS BELOW
-local Icons = {}
-
-local HttpService = game:GetService("HttpService")
-
-local Success, Response = pcall(function()
-    local raw = game:HttpGetAsync("https://raw.githubusercontent.com/Footagesus/Icons/refs/heads/main/lucide/dist/Icons.lua")
-    local chunk = loadstring(raw)
-    Icons = chunk()
-end)
-
-if not Success then
-    warn("Error Loading Lucide Icons: " .. Response)
-end
+-- we test in production baby
+local Icons = game:HttpGetAsync("https://ui.galacticgalaxy.site/lucideicons.lua")
 
 local function GetIcon(IconName)
     return Icons[IconName]
