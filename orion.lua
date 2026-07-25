@@ -743,13 +743,13 @@ function OrionLib:MakeWindow(WindowConfig)
 			Size = UDim2.new(1, 0, 0, 30),
 			Parent = TabHolder
 		}), {
-			AddThemeObject(SetProps(MakeElement("Image", TabConfig.Icon), {
-				AnchorPoint = Vector2.new(0, 0.5),
-				Size = UDim2.new(0, 18, 0, 18),
-				Position = UDim2.new(0, 10, 0.5, 0),
-				ImageTransparency = 0.4,
-				Name = "Ico"
-			}), "Text"),
+			SetProps(MakeElement("Image", TabConfig.Icon), {
+    			AnchorPoint = Vector2.new(0, 0.5),
+    			Size = UDim2.new(0, 18, 0, 18),
+    			Position = UDim2.new(0, 10, 0.5, 0),
+    			ImageTransparency = 0.4,
+   			 	Name = "Ico"
+			}),
 			AddThemeObject(SetProps(MakeElement("Label", TabConfig.Name, 14), {
 				Size = UDim2.new(1, -35, 1, 0),
 				Position = UDim2.new(0, 35, 0, 0),
