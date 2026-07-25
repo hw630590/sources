@@ -27,7 +27,9 @@ local OrionLib = {
 }
 
 -- we test in production baby
-local Icons = game:HttpGetAsync("https://ui.galacticgalaxy.site/lucideicons.lua")
+local raw = game:HttpGetAsync("https://ui.galacticgalaxy.site/lucideicons.lua")
+local chunk = loadstring(raw)
+local Icons = chunk()
 
 local function GetIcon(IconName)
     return Icons[IconName]
